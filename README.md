@@ -1,5 +1,7 @@
 # Sigil
 
+**Site oficial:** [Sigil — navegador para Windows](https://sigil-browser.fruitfultapir4.chatgpt.site)
+
 Navegador para Windows x64. As versões são públicas; o repositório do código-fonte é privado.
 
 ## Versão recomendada: 0.7.1
