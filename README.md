@@ -4,17 +4,17 @@
 
 Navegador para Windows x64. As versões são públicas; o repositório do código-fonte é privado.
 
-## Windows — versão recomendada: 0.7.2
+## Windows — versão recomendada: 0.7.3
 
-[Notas e arquivos da versão 0.7.2](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.2)
+[Notas e arquivos da versão 0.7.3](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.3)
 
-- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.2/Sigil-0.7.2-instalador-x64.exe)
-- [Portátil](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.2/Sigil-0.7.2-portatil-x64.exe)
-- [Portátil rápida — ZIP completo](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.2/Sigil-0.7.2-portatil-rapido-x64.zip)
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.3/Sigil-0.7.3-instalador-x64.exe)
+- [Portátil](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.3/Sigil-0.7.3-portatil-x64.exe)
+- [Portátil rápida — ZIP completo](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.3/Sigil-0.7.3-portatil-rapido-x64.zip)
 
 A portátil rápida deve ser extraída por inteiro. Abra `Sigil.exe` fora do ZIP, mantendo as pastas `resources`, `locales` e as DLLs.
 
-A 0.7.2 permite escolher ícones PNG, SVG ou JPEG para os atalhos da tela inicial do instalador nas configurações protegidas por senha. A lista padrão passa a ter Google, YouTube, TikTok, Facebook e Instagram; listas personalizadas são preservadas. O botão **Buscar atualização** consulta a fonte salva.
+A 0.7.3 corrige o preenchimento do servidor oficial ao atualizar cópias antigas que estavam com o endereço vazio, inclusive a 0.7.2. A correção vale para o instalado e os dois portáteis e preserva servidores personalizados e a escolha de manter as atualizações desativadas. Os ícones personalizados da tela inicial e o botão **Buscar atualização** continuam disponíveis.
 
 A [0.7.0](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.0) foi preservada com seus arquivos originais e um aviso sobre incompatibilidades do atualizador corrigidas desde a 0.7.1.
 
@@ -26,17 +26,17 @@ Para Android 10 ou superior, ARM64. Distribuição experimental para validar no 
 
 ## Atualizações do Windows
 
-A primeira atualização de uma cópia 0.7.0 ou anterior para 0.7.2 deve ser manual. Feche todas as janelas antes de instalar ou substituir a cópia portátil. Preserve suas configurações.
+A 0.7.3 preenche automaticamente o servidor oficial quando ele estava vazio nas configurações de uma versão anterior, inclusive a 0.7.2. Isso vale para o instalado, o portátil autoextraível e o portátil rápido. Fontes personalizadas e a escolha de manter as atualizações desativadas são preservadas.
 
-A 0.7.1 pode receber a 0.7.2 automaticamente se a fonte oficial já estiver habilitada e salva. Na 0.7.2, novas cópias trazem o servidor oficial definido. Configurações antigas com atualizações habilitadas e servidor vazio recebem essa fonte; servidores personalizados e a escolha de desativar as atualizações são preservados.
+Cópias 0.7.1 e 0.7.2 com a fonte oficial habilitada e salva podem receber a 0.7.3 automaticamente. Uma cópia sem servidor precisa receber a 0.7.3 manualmente uma vez; ao abrir, o endereço será preenchido. A 0.7.0 e anteriores também precisam da atualização manual. Feche todas as janelas e preserve suas configurações antes de instalar ou substituir o portátil.
 
-Em cada cópia, abra as configurações protegidas por senha, habilite as atualizações e salve esta fonte, se necessário:
+Fonte oficial:
 
 ```text
 https://raw.githubusercontent.com/WizardNeko94/sigil-releases/main/updates/stable.json
 ```
 
-Use **Buscar atualização** para consultar agora. Salve as alterações para liberar o botão. As próximas versões assinadas serão baixadas em segundo plano e preparadas para aplicação ao fechar todas as janelas. Isso depende da fonte configurada, internet e permissão de escrita na pasta do aplicativo; não é uma instalação remota em outros computadores.
+Nas configurações protegidas, ative as atualizações e salve se estavam desativadas. Use **Buscar atualização** para consultar agora. Os pacotes verificados são baixados em segundo plano e preparados para aplicação ao fechar todas as janelas. Isso depende de internet e permissão de escrita na pasta do aplicativo.
 
 O manifesto usa assinatura Ed25519 e os pacotes são conferidos por tamanho e SHA-256. Os executáveis não possuem certificado Authenticode de editor do Windows.
 
