@@ -1,29 +1,33 @@
-# Sigil para Windows x64
+# Sigil
 
-Repositório público de versões e manifestos assinados. O repositório do código-fonte é privado.
+Navegador para Windows x64. As versões são públicas; o repositório do código-fonte é privado.
 
-## Versão 0.7.0
+## Versão recomendada: 0.7.1
 
-A [0.7.0](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.0) está publicada com os três pacotes originais preservados.
+[Notas e arquivos da versão 0.7.1](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.1)
 
-**Compatibilidade do atualizador:** o teste com o servidor real encontrou um erro no tratamento do `Content-Length` de respostas gzip. A 0.7.0 pode recusar o manifesto comprimido como `UPDATE_SIZE_INVALID`. A correção 0.7.1 está sendo preparada; o atualizador da 0.7.0 não deve ser considerado funcional neste servidor. O problema não altera os arquivos já publicados nem sua navegação.
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.1/Sigil-0.7.1-instalador-x64.exe)
+- [Portátil](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.1/Sigil-0.7.1-portatil-x64.exe)
+- [Portátil rápida — ZIP completo](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.7.1/Sigil-0.7.1-portatil-rapido-x64.zip)
 
-A primeira troca para a versão corrigida será manual. Preserve suas configurações e feche todas as janelas antes de substituir arquivos.
+A portátil rápida deve ser extraída por inteiro. Abra `Sigil.exe` fora do ZIP, mantendo as pastas `resources`, `locales` e as DLLs.
 
-## Pacotes
+A 0.7.1 corrige respostas HTTP comprimidas e redirecionamentos de download no atualizador. A [0.7.0](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.0) foi preservada com seus arquivos originais e um aviso sobre essas incompatibilidades.
 
-- Instalador: assistente de instalação e atalhos.
-- Portátil: executável autoextraível.
-- Portátil rápida: extraia todo o ZIP e execute `Sigil.exe` fora do ZIP, mantendo DLLs, `resources` e `locales`.
+## Atualizações
 
-Os executáveis não possuem certificado Authenticode de editor do Windows.
+A primeira atualização de uma cópia 0.7.0 ou anterior para 0.7.1 deve ser manual. Feche todas as janelas antes de instalar ou substituir a cópia portátil. Preserve suas configurações.
 
-## Fonte de atualizações
-
-Endereço reservado para as versões assinadas, a usar com o cliente corrigido após validação:
+Depois, em cada cópia, abra as configurações protegidas por senha, habilite as atualizações e salve esta fonte:
 
 ```text
 https://raw.githubusercontent.com/WizardNeko94/sigil-releases/main/updates/stable.json
 ```
 
-Nenhum token ou login do GitHub é necessário no Sigil para baixar versões públicas. A chave privada de publicação não acompanha os repositórios ou binários.
+Use **Verificar atualizações** para consultar. As próximas versões assinadas serão baixadas em segundo plano e preparadas para aplicação ao fechar todas as janelas. Isso depende da fonte configurada, internet e permissão de escrita na pasta do aplicativo; não é uma instalação remota em outros computadores.
+
+O manifesto usa assinatura Ed25519 e os pacotes são conferidos por tamanho e SHA-256. Os executáveis não possuem certificado Authenticode de editor do Windows.
+
+## Código-fonte
+
+O código-fonte do aplicativo fica em repositório privado. Este repositório contém apenas informações da distribuição e o manifesto público. Os arquivos **Source code** gerados automaticamente pelo GitHub representam o conteúdo deste repositório público, sem o projeto do aplicativo.
