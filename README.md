@@ -1,10 +1,10 @@
 # Sigil
 
-**Site oficial:** [Sigil — navegador para Windows](https://sigil-browser.fruitfultapir4.chatgpt.site)
+**Site oficial:** [Sigil — navegador para Windows e Android experimental](https://wizardneko94.github.io)
 
 Navegador para Windows x64. As versões são públicas; o repositório do código-fonte é privado.
 
-## Versão recomendada: 0.7.1
+## Windows — versão recomendada: 0.7.1
 
 [Notas e arquivos da versão 0.7.1](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.1)
 
@@ -16,7 +16,13 @@ A portátil rápida deve ser extraída por inteiro. Abra `Sigil.exe` fora do ZIP
 
 A 0.7.1 corrige respostas HTTP comprimidas e redirecionamentos de download no atualizador. A [0.7.0](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.7.0) foi preservada com seus arquivos originais e um aviso sobre essas incompatibilidades.
 
-## Atualizações
+## Android — experimental
+
+[Baixar APK de teste 0.1.0-dev](https://github.com/WizardNeko94/sigil-releases/releases/download/android-v0.1.0-dev/Sigil-Android-0.1.0-dev-arm64.apk) · [Notas e limites](https://github.com/WizardNeko94/sigil-releases/releases/tag/android-v0.1.0-dev)
+
+Para Android 10 ou superior, ARM64. Distribuição experimental para validar no celular; ainda não foi executada em aparelho real nesta validação e não está na Play Store. DNS, logins e estabilidade precisam ser confirmados no aparelho. Não é necessário ADB para baixar e instalar o APK no celular.
+
+## Atualizações do Windows
 
 A primeira atualização de uma cópia 0.7.0 ou anterior para 0.7.1 deve ser manual. Feche todas as janelas antes de instalar ou substituir a cópia portátil. Preserve suas configurações.
 
