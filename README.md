@@ -1,12 +1,18 @@
 # Sigil para Windows
 
-A versão estável para Windows é a **0.8.14**. A versão para Windows melhora a abertura de links de login que chamam um aplicativo instalado no computador. O pareamento por QR Code prioriza o Wi-Fi ou a Ethernet sobre adaptadores virtuais. A conexão de espelhamento continua ativa quando a imagem fica parada e o celular continua respondendo. O navegador usa Electron 45.6.1 e Chromium 156.0.8078.129. [Novidades da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.8.14)
+A versão estável para Windows é a **0.8.15**. O navegador usa Electron 45.7.0 e Chromium 156.0.8078.129. [Novidades da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.8.15)
+
+- No Laser Box do MakerLab, a prévia 3D volta a renderizar o modelo e permite girá-lo e ver as peças. No MakerWorld, o botão de abrir no Bambu Studio pode chamar o aplicativo instalado no Windows após a sua confirmação.
+- O espelhamento ignora adaptadores vEthernet do Hyper-V ao listar redes e gerar o QR Code.
+- Os atalhos da página inicial agora procuram ícones indicados pelo próprio site quando o favicon convencional está indisponível. A prévia nas configurações acompanha o ícone encontrado.
+- As configurações abrem em uma janela independente. Você pode voltar à página e depois retomar a edição dos atalhos ou de outras opções.
+- Ao clicar no escudo, você pode digitar ou colar um link para consultar no Site Confiável. O endereço da página aberta não é enviado automaticamente.
 
 ## Downloads para Windows x64
 
-- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.14/Sigil-0.8.14-instalador-x64.exe)
-- [Portátil em um único executável](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.14/Sigil-0.8.14-portatil-x64.exe)
-- [Portátil rápido em ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.14/Sigil-0.8.14-portatil-rapido-x64.zip) — extraia a pasta e abra o arquivo Sigil.exe.
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.15/Sigil-0.8.15-instalador-x64.exe)
+- [Portátil em um único executável](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.15/Sigil-0.8.15-portatil-x64.exe)
+- [Portátil rápido em ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.15/Sigil-0.8.15-portatil-rapido-x64.zip) — extraia a pasta e abra o arquivo Sigil.exe.
 
 Com as atualizações automáticas habilitadas, o Sigil baixa o novo pacote em segundo plano e o aplica quando você fecha todas as janelas. A edição instalada também pode verificar atualizações ao entrar no Windows. Quem ainda usa a 0.7.2, 0.7.3 ou 0.7.4 precisa instalar ou substituir manualmente pela versão atual uma vez para atualizar o auxiliar.
 
