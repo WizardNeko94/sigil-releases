@@ -1,12 +1,12 @@
 # Sigil para Windows
 
-A versão estável para Windows é a **0.8.12**. O botão de tela cheia do player expande o vídeo até as bordas do monitor. Use Esc para voltar à página. A barra de vídeo pode ser recolhida e exibida novamente. Você pode escolher um instante do vídeo, conferir a prévia e salvar o quadro em PNG. A miniatura do vídeo também tem prévia antes do download. O navegador usa Electron 45.6.1 e Chromium 156.0.8078.129. [Novidades da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.8.12)
+A versão estável para Windows é a **0.8.13**. No YouTube, a barra apresenta atalhos de vídeo e áudio e confirma o formato do arquivo e a resolução do vídeo ao clicar em Baixar. Escolha Ver todas as qualidades para consultar as resoluções antes do download. Em Miniatura, você vê a prévia da melhor imagem disponível antes de baixar. O navegador usa Electron 45.6.1 e Chromium 156.0.8078.129. [Novidades da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.8.13)
 
 ## Downloads para Windows x64
 
-- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.12/Sigil-0.8.12-instalador-x64.exe)
-- [Portátil em um único executável](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.12/Sigil-0.8.12-portatil-x64.exe)
-- [Portátil rápido em ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.12/Sigil-0.8.12-portatil-rapido-x64.zip) — extraia a pasta e abra o arquivo Sigil.exe.
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.13/Sigil-0.8.13-instalador-x64.exe)
+- [Portátil em um único executável](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.13/Sigil-0.8.13-portatil-x64.exe)
+- [Portátil rápido em ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.13/Sigil-0.8.13-portatil-rapido-x64.zip) — extraia a pasta e abra o arquivo Sigil.exe.
 
 Com as atualizações automáticas habilitadas, o Sigil baixa o novo pacote em segundo plano e o aplica quando você fecha todas as janelas. A edição instalada também pode verificar atualizações ao entrar no Windows. Quem ainda usa a 0.7.2, 0.7.3 ou 0.7.4 precisa instalar ou substituir manualmente pela versão atual uma vez para atualizar o auxiliar.
 
