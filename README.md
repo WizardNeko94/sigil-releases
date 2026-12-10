@@ -12,6 +12,6 @@ Com as atualizações automáticas habilitadas, o Sigil baixa o novo pacote em s
 
 ## Android
 
-O APK **0.5.8-dev** é experimental e está disponível para teste em aparelhos ARM64. [Baixar APK](https://github.com/WizardNeko94/sigil-releases/releases/download/android-v0.5.8-dev/Sigil-Android-0.5.8-dev-unificado-arm64.apk) · [Notas da versão Android](https://github.com/WizardNeko94/sigil-releases/releases/tag/android-v0.5.8-dev)
+O APK **0.5.9-dev** é experimental e está disponível para teste em aparelhos ARM64. [Baixar APK](https://github.com/WizardNeko94/sigil-releases/releases/download/android-v0.5.9-dev/Sigil-Android-0.5.9-dev-unificado-arm64.apk) · [Notas da versão Android](https://github.com/WizardNeko94/sigil-releases/releases/tag/android-v0.5.9-dev)
 
 A [página oficial do Sigil](https://wizardneko94.github.io/) reúne os downloads das duas plataformas. Este repositório público contém os pacotes de distribuição e os manifestos de atualização. O código-fonte do navegador fica no repositório privado.
