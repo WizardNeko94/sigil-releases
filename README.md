@@ -10,7 +10,11 @@ As sessões ficam acima das abas. Clique com o botão direito no nome de uma ses
 - [Portátil EXE](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-portatil-x64.exe) · 451,2 MB
 - [Portátil rápido ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-portatil-rapido-x64.zip) · 463,6 MB
 
-**A instalação é manual**, inclusive para quem usou a prévia 0.8.17. Feche o Sigil antes de instalar. Esta versão fica em uma pasta separada e preserva a instalação anterior. Nos portáteis, extraia o pacote completo e abra **Sigil.exe**. Para definir o navegador padrão, abra **Gerenciar Sigil.exe** e confirme a escolha no Windows.
+**Já usa a 0.8.15 no Windows?** Com as atualizações automáticas ativas no canal oficial, o Sigil baixa a versão intermediária 0.8.16. Quando o download terminar, feche todas as janelas e abra o Sigil pelo atalho de sempre. A 0.8.16 prepara a 0.8.17 automaticamente. Aguarde a abertura do navegador. Se o Windows pedir autorização, confirme para continuar.
+
+Reserve pelo menos 2 GB livres. A transferência total fica entre 583 e 622 MB. A versão intermediária permanece como iniciador. Nos portáteis, mantenha a pasta **Sigil-Atualizacoes** junto ao arquivo que abre o Sigil.
+
+**Instalação manual** · Para uma nova instalação, para quem usou a prévia 0.8.17 ou prefere atualizar manualmente, feche o Sigil e escolha um dos pacotes acima. Nos portáteis, extraia o pacote completo e abra **Sigil.exe**. Para definir o navegador padrão, abra **Gerenciar Sigil.exe** e confirme a escolha no Windows.
 
 A busca por atualizações pode ser automática. A instalação das próximas versões é manual. O Sigil verifica a assinatura do manifesto de atualização. Os executáveis ainda não têm assinatura digital do Windows.
 
