@@ -1,26 +1,30 @@
 # Sigil para Windows
 
-Versão estável **0.8.18** para Windows x64 · [Notas da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/windows-v0.8.18)
+Versão estável **0.8.19** para Windows x64 · [Notas da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/windows-v0.8.19)
 
-Abra duas abas e clique em **Dividir ou reunir páginas** para ver a aba atual e a vizinha lado a lado. Clique de novo para reunir as páginas. Nenhuma aba extra é criada. Depois de arrastar uma aba para outra janela, use **+** na faixa superior para criar uma sessão nessa janela.
+O Sigil usa menos memória ao abrir várias páginas do mesmo site e ao carregar a página inicial com muitos ícones. Cada sessão mantém seus dados separados.
 
-Em **Configurações → Aparência e navegação**, você pode ocultar separadamente o botão de divisão e a faixa de sessões. Feche todas as janelas do Sigil e abra o navegador novamente para aplicar. A barra superior mostra a versão 0.8.18.
+Escolha nas configurações se quer exibir os controles de sessões e de divisão de páginas. Para dividir a tela, abra duas abas e clique em **Dividir ou reunir páginas**.
+
+Na versão 0.8.19, o Sigil só verifica automaticamente se há atualizações ao abrir o navegador. Quando encontra uma nova versão, baixa o pacote em segundo plano e aplica a atualização depois que você fecha todas as janelas do Sigil.
+
+O Sigil não inicia com o Windows nem cria tarefas agendadas. O instalador da 0.8.19 remove a entrada de inicialização automática da versão anterior instalada na mesma conta do Windows.
+
+Corrigimos a busca manual. Em **Configurações → Atualizações do Sigil**, clique em **Buscar e atualizar** para conferir se há uma nova versão. Nesse painel você também pode desligar a busca automática, que vem ativada por padrão. Se você já a desativou, o Sigil mantém sua escolha.
 
 ## Downloads para Windows x64
 
-- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.18/Sigil-0.8.18-instalador-x64.exe) · 451,3 MB
-- [Portátil EXE](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.18/Sigil-0.8.18-portatil-x64.exe) · 451,0 MB
-- [Portátil rápido ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.18/Sigil-0.8.18-portatil-rapido-x64.zip) · 463,5 MB
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.19/Sigil-0.8.19-instalador-x64.exe) · 451,5 MB
+- [Portátil EXE](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.19/Sigil-0.8.19-portatil-x64.exe) · 451,2 MB
+- [Portátil rápido ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.19/Sigil-0.8.19-portatil-rapido-x64.zip) · 463,7 MB
 
-O instalador reúne o navegador e as opções de registro em um único programa. Feche o Sigil antes de instalar. O instalador substitui as versões anteriores compatíveis da mesma conta do Windows e preserva suas configurações. Para abrir links HTTP e HTTPS com o Sigil, vá a **Configurações → Navegador padrão → Definir como padrão** e confirme no Windows.
+**Usa a 0.8.17 ou a 0.8.18 instalada?** Feche o Sigil e execute o instalador da 0.8.19 uma única vez. Ele substitui a instalação anterior da mesma conta do Windows e mantém suas configurações. Não é preciso desinstalar antes. Se a 0.8.17 pedir o gerenciador, abra diretamente o novo instalador.
 
-**Já usa o Sigil?** A versão 0.8.15 e a 0.8.16 original com atualizações automáticas ativas no canal oficial podem receber a 0.8.18. Após o download, feche todas as janelas e reabra o Sigil. Se a 0.8.16 já abre a 0.8.17, ou se você usa a 0.8.17, baixe o instalador acima ou escolha o portátil que já usa.
+**Usa um portátil?** Feche o Sigil e substitua o pacote antigo pela edição portátil da 0.8.19. Execute o EXE de extração ou descompacte o ZIP em uma pasta nova com permissão de gravação. Abra **Sigil.exe** nessa pasta. Se usava um atalho, aponte-o para o novo arquivo.
 
 Se o Sigil foi instalado para **todos os usuários** do computador, o administrador precisa remover essa instalação em **Aplicativos instalados** antes de executar o novo instalador.
 
-**Portáteis** · Para uma instalação nova, extraia o pacote inteiro e abra **Sigil.exe**. Na atualização automática de um portátil antigo, mantenha a pasta **Sigil-Atualizacoes** ao lado do programa. Reserve pelo menos 2 GB livres.
-
-A 0.8.18 permite buscar novas versões automaticamente. Para instalá-las, baixe o pacote indicado. O Sigil verifica a assinatura dos manifestos de atualização. Os executáveis ainda não têm assinatura digital do Windows.
+O Sigil verifica a assinatura das informações de atualização e confere o arquivo baixado antes de aplicá-lo. Os executáveis ainda não têm assinatura digital do Windows.
 
 [Manifesto assinado para Windows](updates/windows-v1.json)
 
