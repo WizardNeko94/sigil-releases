@@ -1,22 +1,26 @@
 # Sigil para Windows
 
-Versão estável **0.8.17** para Windows x64 · [Notas da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/windows-v0.8.17)
+Versão estável **0.8.18** para Windows x64 · [Notas da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/windows-v0.8.18)
 
-As sessões ficam acima das abas. Clique com o botão direito no nome de uma sessão para renomeá-la ou fechar só aquela sessão. Com duas ou mais sessões abertas, arraste uma para uma nova janela ou escolha **Mover para nova janela**. Para reuni-las, solte o nome na faixa de sessões da outra janela. As abas, os logins e a divisão de tela acompanham a sessão.
+Abra duas abas e clique em **Dividir ou reunir páginas** para ver a aba atual e a vizinha lado a lado. Clique de novo para reunir as páginas. Nenhuma aba extra é criada. Depois de arrastar uma aba para outra janela, use **+** na faixa superior para criar uma sessão nessa janela.
+
+Em **Configurações → Aparência e navegação**, você pode ocultar separadamente o botão de divisão e a faixa de sessões. Feche todas as janelas do Sigil e abra o navegador novamente para aplicar. A barra superior mostra a versão 0.8.18.
 
 ## Downloads para Windows x64
 
-- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-instalador-x64.exe) · 451,3 MB
-- [Portátil EXE](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-portatil-x64.exe) · 451,2 MB
-- [Portátil rápido ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-portatil-rapido-x64.zip) · 463,6 MB
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.18/Sigil-0.8.18-instalador-x64.exe) · 451,3 MB
+- [Portátil EXE](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.18/Sigil-0.8.18-portatil-x64.exe) · 451,0 MB
+- [Portátil rápido ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.18/Sigil-0.8.18-portatil-rapido-x64.zip) · 463,5 MB
 
-**Já usa a 0.8.15 no Windows?** Com as atualizações automáticas ativas no canal oficial, o Sigil baixa a versão intermediária 0.8.16. Quando o download terminar, feche todas as janelas e abra o Sigil pelo atalho de sempre. A 0.8.16 prepara a 0.8.17 automaticamente. Aguarde a abertura do navegador. Se o Windows pedir autorização, confirme para continuar.
+O instalador reúne o navegador e as opções de registro em um único programa. Feche o Sigil antes de instalar. O instalador substitui as versões anteriores compatíveis da mesma conta do Windows e preserva suas configurações. Para abrir links HTTP e HTTPS com o Sigil, vá a **Configurações → Navegador padrão → Definir como padrão** e confirme no Windows.
 
-Reserve pelo menos 2 GB livres. A transferência total fica entre 583 e 622 MB. A versão intermediária permanece como iniciador. Nos portáteis, mantenha a pasta **Sigil-Atualizacoes** junto ao arquivo que abre o Sigil.
+**Já usa o Sigil?** A versão 0.8.15 e a 0.8.16 original com atualizações automáticas ativas no canal oficial podem receber a 0.8.18. Após o download, feche todas as janelas e reabra o Sigil. Se a 0.8.16 já abre a 0.8.17, ou se você usa a 0.8.17, baixe o instalador acima ou escolha o portátil que já usa.
 
-**Instalação manual** · Para uma nova instalação, para quem usou a prévia 0.8.17 ou prefere atualizar manualmente, feche o Sigil e escolha um dos pacotes acima. Nos portáteis, extraia o pacote completo e abra **Sigil.exe**. Para definir o navegador padrão, abra **Gerenciar Sigil.exe** e confirme a escolha no Windows.
+Se o Sigil foi instalado para **todos os usuários** do computador, o administrador precisa remover essa instalação em **Aplicativos instalados** antes de executar o novo instalador.
 
-A busca por atualizações pode ser automática. A instalação das próximas versões é manual. O Sigil verifica a assinatura do manifesto de atualização. Os executáveis ainda não têm assinatura digital do Windows.
+**Portáteis** · Para uma instalação nova, extraia o pacote inteiro e abra **Sigil.exe**. Na atualização automática de um portátil antigo, mantenha a pasta **Sigil-Atualizacoes** ao lado do programa. Reserve pelo menos 2 GB livres.
+
+A 0.8.18 permite buscar novas versões automaticamente. Para instalá-las, baixe o pacote indicado. O Sigil verifica a assinatura dos manifestos de atualização. Os executáveis ainda não têm assinatura digital do Windows.
 
 [Manifesto assinado para Windows](updates/windows-v1.json)
 
