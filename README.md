@@ -1,32 +1,20 @@
 # Sigil para Windows
 
-A versão estável para Windows é a **0.8.15**. O navegador usa Electron 45.7.0 e Chromium 156.0.8078.129. [Novidades da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/v0.8.15)
+Versão estável **0.8.17** para Windows x64 · [Notas da versão](https://github.com/WizardNeko94/sigil-releases/releases/tag/windows-v0.8.17)
 
-- No Laser Box do MakerLab, a prévia 3D volta a renderizar o modelo e permite girá-lo e ver as peças. No MakerWorld, o botão de abrir no Bambu Studio pode chamar o aplicativo instalado no Windows após a sua confirmação.
-- O espelhamento ignora adaptadores vEthernet do Hyper-V ao listar redes e gerar o QR Code.
-- Os atalhos da página inicial agora procuram ícones indicados pelo próprio site quando o favicon convencional está indisponível. A prévia nas configurações acompanha o ícone encontrado.
-- As configurações abrem em uma janela independente. Você pode voltar à página e depois retomar a edição dos atalhos ou de outras opções.
-- Ao clicar no escudo, você pode digitar ou colar um link para consultar no Site Confiável. O endereço da página aberta não é enviado automaticamente.
+As sessões ficam acima das abas. Clique com o botão direito no nome de uma sessão para renomeá-la ou fechar só aquela sessão. Com duas ou mais sessões abertas, arraste uma para uma nova janela ou escolha **Mover para nova janela**. Para reuni-las, solte o nome na faixa de sessões da outra janela. As abas, os logins e a divisão de tela acompanham a sessão.
 
 ## Downloads para Windows x64
 
-- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.15/Sigil-0.8.15-instalador-x64.exe)
-- [Portátil em um único executável](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.15/Sigil-0.8.15-portatil-x64.exe)
-- [Portátil rápido em ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/v0.8.15/Sigil-0.8.15-portatil-rapido-x64.zip) — extraia a pasta e abra o arquivo Sigil.exe.
+- [Instalador](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-instalador-x64.exe) · 451,3 MB
+- [Portátil EXE](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-portatil-x64.exe) · 451,2 MB
+- [Portátil rápido ZIP](https://github.com/WizardNeko94/sigil-releases/releases/download/windows-v0.8.17/Sigil-0.8.17-portatil-rapido-x64.zip) · 463,6 MB
 
-Com as atualizações automáticas habilitadas, o Sigil baixa o novo pacote em segundo plano e o aplica quando você fecha todas as janelas. A edição instalada também pode verificar atualizações ao entrar no Windows. Quem ainda usa a 0.7.2, 0.7.3 ou 0.7.4 precisa instalar ou substituir manualmente pela versão atual uma vez para atualizar o auxiliar.
+**A instalação é manual**, inclusive para quem usou a prévia 0.8.17. Feche o Sigil antes de instalar. Esta versão fica em uma pasta separada e preserva a instalação anterior. Nos portáteis, extraia o pacote completo e abra **Sigil.exe**. Para definir o navegador padrão, abra **Gerenciar Sigil.exe** e confirme a escolha no Windows.
 
-## Prévia do Sigil Chromium 0.8.17 para Windows x64
+A busca por atualizações pode ser automática. A instalação das próximas versões é manual. O Sigil verifica a assinatura do manifesto de atualização. Os executáveis ainda não têm assinatura digital do Windows.
 
-O clique direito no nome de uma sessão abre um menu para renomear ou fechar apenas aquela sessão. Com duas ou mais sessões, também é possível mover uma delas para outra janela. Arraste o nome para a faixa de sessões da janela original para reuni-las.
-
-Esta prévia tem instalação manual e canal de atualização próprio. Pode ser usada ao lado da versão clássica. O Windows ainda a identifica como edição de teste. Os executáveis não têm assinatura digital do Windows.
-
-- [Instalador da prévia](https://github.com/WizardNeko94/sigil-releases/releases/download/chromium-native-v0.8.17/Sigil-Chromium-0.8.17-instalador-x64.exe)
-- [Portátil EXE da prévia](https://github.com/WizardNeko94/sigil-releases/releases/download/chromium-native-v0.8.17/Sigil-Chromium-0.8.17-portatil-x64.exe)
-- [Portátil rápido ZIP da prévia](https://github.com/WizardNeko94/sigil-releases/releases/download/chromium-native-v0.8.17/Sigil-Chromium-0.8.17-portatil-rapido-x64.zip)
-
-[Notas da versão 0.8.17](https://github.com/WizardNeko94/sigil-releases/releases/tag/chromium-native-v0.8.17) · [Manifesto assinado](updates/chromium-native-v1.json)
+[Manifesto assinado para Windows](updates/windows-v1.json)
 
 ## Android
 
